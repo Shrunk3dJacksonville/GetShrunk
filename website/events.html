@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book Shrunk 3D Jacksonville for your event — weddings, corporate activations, fundraisers, conventions, and more. Three booking models available.">
+  <title>Book an Event | Shrunk 3D Jacksonville</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-text">Shrunk 3D <span>Jacksonville</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products & Pricing</a></li>
+      <li><a href="events.html" class="active">Book an Event</a></li>
+      <li><a href="nil.html">NIL Program</a></li>
+      <li><a href="photos.html">Order via Photos</a></li>
+    </ul>
+    <a href="#booking-form" class="btn btn-primary nav-cta btn-sm">Get a Quote</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products & Pricing</a>
+    <a href="events.html">Book an Event</a>
+    <a href="nil.html">NIL Program</a>
+    <a href="photos.html">Order via Photos</a>
+    <a href="#booking-form" class="btn btn-primary">Get a Quote</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" style="border-top:none;">
+  <div class="container">
+    <span class="hero-eyebrow">Event Bookings</span>
+    <h1>Bring the Experience<br><span>to Your Event</span></h1>
+    <p class="hero-subtitle">The 95-camera scanning rig. Your venue. Guests walk away with something they'll never forget.</p>
+    <div class="hero-ctas">
+      <a href="#booking-form" class="btn btn-primary btn-lg">Submit a Booking Inquiry</a>
+      <a href="#models" class="btn btn-secondary btn-lg">See Booking Models</a>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE EVENT PRICING TEASER -->
+<section style="padding:32px 0;border-top:none;">
+  <div class="container">
+    <div class="callout-box">
+      <h3>🎯 Live Event Pricing = Your Guests' Biggest Perk</h3>
+      <p>When you bring Shrunk 3D Jacksonville to your event, your guests unlock exclusive live event pricing — starting at $75. That's pricing they can't get anywhere else. It's the reason people are glad they came.</p>
+    </div>
+  </div>
+</section>
+
+<!-- THREE BOOKING MODELS -->
+<section id="models">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Three Ways to Book</span>
+      <h2>Choose the Model That Fits Your Event</h2>
+    </div>
+
+    <div class="tabs" id="model-tabs">
+      <button class="tab-btn active" onclick="switchTab('rental', this)">📷 Photobooth Rental</button>
+      <button class="tab-btn" onclick="switchTab('partner', this)">🤝 Community Partner</button>
+      <button class="tab-btn" onclick="switchTab('vendor', this)">🏪 Retail Vendor</button>
+    </div>
+
+    <!-- MODEL 1: RENTAL -->
+    <div class="tab-panel active" id="tab-rental">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+        <div>
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:20px;">
+            <span style="font-size:2.5rem;">📷</span>
+            <div>
+              <h3 style="margin-bottom:4px;">Photobooth Rental</h3>
+              <span class="badge badge-orange">Paid by organizer</span>
+            </div>
+          </div>
+          <p>The organizer pays Dave directly for the time. You control the schedule, the access, and the experience. Dave runs the rig — you own the event.</p>
+          <p>Perfect for events where scanning is a featured attraction or corporate perk, not just an add-on vendor.</p>
+          <div class="divider"></div>
+          <h4 style="margin-bottom:14px;color:var(--white);">Pricing</h4>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="background:var(--mid);border-radius:var(--radius);padding:16px;display:flex;justify-content:space-between;align-items:center;">
+              <span style="color:var(--light-grey);">Base Rate</span>
+              <span style="font-weight:700;color:var(--white);">$175/hr · 2hr minimum ($350)</span>
+            </div>
+            <div style="background:var(--mid);border-radius:var(--radius);padding:16px;display:flex;justify-content:space-between;align-items:center;">
+              <span style="color:var(--light-grey);">With Branding Package</span>
+              <span style="font-weight:700;color:var(--white);">~$500 / 2 hours</span>
+            </div>
+            <div style="background:var(--mid);border-radius:var(--radius);padding:16px;display:flex;justify-content:space-between;align-items:center;">
+              <span style="color:var(--light-grey);">Brand Activation (4hr+)</span>
+              <span style="font-weight:700;color:var(--white);">$800+</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <h4 style="margin-bottom:14px;color:var(--blue-light);">Best For</h4>
+            <div class="event-types">
+              <span class="event-type-chip">🏢 Corporate events</span>
+              <span class="event-type-chip">✨ Brand activations</span>
+              <span class="event-type-chip">🎉 Private parties</span>
+              <span class="event-type-chip">🚀 Product launches</span>
+              <span class="event-type-chip">🎊 Company celebrations</span>
+              <span class="event-type-chip">👑 VIP experiences</span>
+            </div>
+          </div>
+          <div class="card mt-4">
+            <h4 style="margin-bottom:10px;color:var(--white);">What's Included</h4>
+            <ul class="photo-req-list">
+              <li>95-camera scanning rig on-site</li>
+              <li>Full setup and breakdown by Dave</li>
+              <li>Live scanning for your guests</li>
+              <li>Self-powered — no external power needed</li>
+              <li>Dave handles all guest interaction</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODEL 2: COMMUNITY PARTNER -->
+    <div class="tab-panel" id="tab-partner">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+        <div>
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:20px;">
+            <span style="font-size:2.5rem;">🤝</span>
+            <div>
+              <h3 style="margin-bottom:4px;">Community Partner</h3>
+              <span class="badge badge-green">No fee to organizer</span>
+            </div>
+          </div>
+          <p>No cost to your organization. Dave brings the rig, runs the booth, and handles all transactions. You get a value-added experience for your guests — and optionally, a fundraising kickback.</p>
+          <p>This is the model for nonprofits, schools, sports teams, and community organizations that want something memorable for their event without budget impact.</p>
+          <div class="divider"></div>
+          <div class="card" style="background:rgba(76,175,80,0.07);border-color:rgba(76,175,80,0.3);">
+            <h4 style="color:#81C784;margin-bottom:10px;">Optional Fundraising Kickback</h4>
+            <p style="font-size:0.95rem;margin-bottom:0;">Dave can offer your organization a <strong style="color:var(--white);">10–20% fundraising kickback</strong> on all revenue generated at your event. Great for team fundraisers, booster clubs, and nonprofit drives. Terms discussed during booking.</p>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <h4 style="margin-bottom:14px;color:var(--blue-light);">Best For</h4>
+            <div class="event-types">
+              <span class="event-type-chip">🏫 Schools</span>
+              <span class="event-type-chip">❤️ Nonprofits</span>
+              <span class="event-type-chip">🏆 Sports teams</span>
+              <span class="event-type-chip">🌍 Community events</span>
+              <span class="event-type-chip">💰 Fundraisers</span>
+              <span class="event-type-chip">🤝 Team events</span>
+              <span class="event-type-chip">🎓 School organizations</span>
+              <span class="event-type-chip">⛪ Religious organizations</span>
+            </div>
+          </div>
+          <div class="notice mt-4">
+            <strong>No upfront cost to your organization.</strong> Revenue is generated by guest purchases on-site at live event pricing. Dave handles all payment collection.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODEL 3: VENDOR -->
+    <div class="tab-panel" id="tab-vendor">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;">
+        <div>
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:20px;">
+            <span style="font-size:2.5rem;">🏪</span>
+            <div>
+              <h3 style="margin-bottom:4px;">Retail Vendor</h3>
+              <span class="badge badge-blue">Dave pays booth fee</span>
+            </div>
+          </div>
+          <p>Dave pays the booth fee to the venue or organizer and sets up as a standard vendor. Guests discover Shrunk 3D naturally, get scanned at live event pricing, and Dave handles everything.</p>
+          <p>This is how Dave shows up at comic cons, car shows, festivals, and markets. If your event accepts vendors, this is the path.</p>
+          <div class="divider"></div>
+          <div class="card">
+            <h4 style="margin-bottom:10px;color:var(--white);">How to Apply</h4>
+            <p style="font-size:0.93rem;margin-bottom:0;">Submit the inquiry form below with your event details. Include the vendor application fee structure if known. Dave will review and respond within 24–48 hours.</p>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <h4 style="margin-bottom:14px;color:var(--blue-light);">Best For</h4>
+            <div class="event-types">
+              <span class="event-type-chip">🦸 Comic cons</span>
+              <span class="event-type-chip">🎪 Festivals</span>
+              <span class="event-type-chip">🛍️ Markets & expos</span>
+              <span class="event-type-chip">🚗 Car shows</span>
+              <span class="event-type-chip">⚽ Sporting events</span>
+              <span class="event-type-chip">🎮 Gaming events</span>
+              <span class="event-type-chip">🏍️ Bike rallies</span>
+              <span class="event-type-chip">🎡 Large public events</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENT REQUIREMENTS -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Logistics</span>
+      <h2>Event Requirements</h2>
+      <p>Here's what we need to show up and run a flawless experience.</p>
+    </div>
+    <div class="grid-2" style="gap:20px;">
+      <div class="card">
+        <span class="card-icon">📐</span>
+        <h3 style="margin-bottom:12px;">Space Requirements</h3>
+        <ul class="photo-req-list">
+          <li>10×20 ft space minimum</li>
+          <li>Indoor preferred — covered outdoor acceptable</li>
+          <li>Clear path for setup equipment</li>
+          <li>Level surface (no ramps, steps, or uneven ground in booth area)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="card-icon">⚡</span>
+        <h3 style="margin-bottom:12px;">Power & Setup</h3>
+        <ul class="photo-req-list">
+          <li>Self-powered — no external power required</li>
+          <li>95 cameras + 8 projectors in the scanning rig</li>
+          <li>2–3 hours for full setup</li>
+          <li>Dave handles all setup and breakdown</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENT TYPES GRID -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Everywhere We Go</span>
+      <h2>Events We Do</h2>
+    </div>
+    <div class="who-grid" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr));">
+      <div class="who-card"><div class="who-card-icon">💍</div><p>Weddings</p></div>
+      <div class="who-card"><div class="who-card-icon">🎖️</div><p>Military Reunions</p></div>
+      <div class="who-card"><div class="who-card-icon">🦸</div><p>Cosplay Conventions</p></div>
+      <div class="who-card"><div class="who-card-icon">🏢</div><p>Corporate Events</p></div>
+      <div class="who-card"><div class="who-card-icon">🎂</div><p>Birthdays</p></div>
+      <div class="who-card"><div class="who-card-icon">🏆</div><p>Sports Teams</p></div>
+      <div class="who-card"><div class="who-card-icon">🏫</div><p>School Events</p></div>
+      <div class="who-card"><div class="who-card-icon">❤️</div><p>Fundraisers</p></div>
+      <div class="who-card"><div class="who-card-icon">🚗</div><p>Car Shows</p></div>
+      <div class="who-card"><div class="who-card-icon">🎮</div><p>Comic Cons</p></div>
+      <div class="who-card"><div class="who-card-icon">🎪</div><p>Expos & Markets</p></div>
+      <div class="who-card"><div class="who-card-icon">🎉</div><p>Private Parties</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section id="booking-form">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Ready to Book?</span>
+      <h2>Submit Your Event Inquiry</h2>
+      <p>Fill out the form below. Dave reviews all inquiries and responds within 24–48 hours to discuss your event and confirm details.</p>
+    </div>
+
+    <div class="form-card" style="max-width:780px;margin:0 auto;">
+      <!-- GHL FORM EMBED POINT
+           Replace this entire form block with your GHL embedded form snippet.
+           Pipeline: "Event Bookings" | Tag: Event-Inquiry
+           Workflow triggers on submit: tag contact, add to pipeline, alert Dave, send auto-reply.
+      -->
+      <form id="event-inquiry-form" onsubmit="handleFormSubmit(event, 'event')">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ev-first-name">First Name *</label>
+            <input type="text" id="ev-first-name" name="firstName" required placeholder="Jane">
+          </div>
+          <div class="form-group">
+            <label for="ev-last-name">Last Name *</label>
+            <input type="text" id="ev-last-name" name="lastName" required placeholder="Smith">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ev-email">Email *</label>
+            <input type="email" id="ev-email" name="email" required placeholder="jane@example.com">
+          </div>
+          <div class="form-group">
+            <label for="ev-phone">Phone</label>
+            <input type="tel" id="ev-phone" name="phone" placeholder="(904) 555-0000">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ev-type">Event Type *</label>
+            <select id="ev-type" name="eventType" required>
+              <option value="">Select event type...</option>
+              <option>Wedding</option>
+              <option>Corporate</option>
+              <option>Fundraiser</option>
+              <option>Convention</option>
+              <option>School</option>
+              <option>Sports</option>
+              <option>Birthday</option>
+              <option>Car Show</option>
+              <option>Expo</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ev-date">Event Date *</label>
+            <input type="date" id="ev-date" name="eventDate" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="ev-venue">Venue Name & Address *</label>
+          <input type="text" id="ev-venue" name="venue" required placeholder="Prime F. Osborn Convention Center, Jacksonville FL">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ev-attendance">Expected Attendance</label>
+            <select id="ev-attendance" name="attendance">
+              <option value="">Select range...</option>
+              <option>Under 50</option>
+              <option>50–150</option>
+              <option>150–300</option>
+              <option>300+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ev-model">Booking Model *</label>
+            <select id="ev-model" name="bookingModel" required>
+              <option value="">Which model fits best?</option>
+              <option>Rental (organizer pays hourly)</option>
+              <option>Community Partner (no fee, optional kickback)</option>
+              <option>Retail Vendor (Dave pays booth fee)</option>
+              <option>Not Sure — Help Me Decide</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="ev-details">Additional Details</label>
+          <textarea id="ev-details" name="details" placeholder="Tell us more about your event — theme, audience, expectations, anything that helps Dave prepare..."></textarea>
+        </div>
+        <div class="form-group">
+          <label for="ev-referral">How did you hear about us?</label>
+          <select id="ev-referral" name="referral">
+            <option value="">Select...</option>
+            <option>Instagram</option>
+            <option>Facebook</option>
+            <option>TikTok</option>
+            <option>A friend or referral</option>
+            <option>Saw the booth at an event</option>
+            <option>Google search</option>
+            <option>QR code / flyer</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-submit">
+          <button type="submit" class="btn btn-primary btn-lg full-width">Submit Event Inquiry →</button>
+        </div>
+        <p class="form-note text-center mt-4">Dave responds to all inquiries within 24–48 hours. No commitment required to submit.</p>
+      </form>
+      <div id="event-success" style="display:none;text-align:center;padding:40px 20px;">
+        <div style="font-size:3rem;margin-bottom:16px;">✅</div>
+        <h3 style="margin-bottom:12px;">Inquiry Submitted!</h3>
+        <p>Thanks for reaching out. Dave will review your event details and contact you within 24–48 hours to discuss the booking and next steps.</p>
+        <p style="margin-top:12px;"><a href="products.html">See what your guests will get →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo-text" style="font-size:1.2rem;">Shrunk 3D <span>Jacksonville</span></span>
+        <p>Your Memories Captured in 3D. Jacksonville & Northeast Florida.</p>
+        <div class="footer-contact-info" style="margin-top:16px;">
+          <div class="footer-contact-item">📞 <a href="tel:9048150701">904-815-0701</a></div>
+          <div class="footer-contact-item">✉️ <a href="mailto:jax@shrunk3d.com">jax@shrunk3d.com</a></div>
+          <div class="footer-contact-item">🌐 <a href="https://www.shrunk3d.com/jacksonville" target="_blank" rel="noopener">shrunk3d.com/jacksonville</a></div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="products.html">Products & Pricing</a></li>
+          <li><a href="events.html">Book an Event</a></li>
+          <li><a href="nil.html">NIL Program</a></li>
+          <li><a href="photos.html">Order via Photos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://instagram.com/Shrunk3D_Jacksonville" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="mailto:jax@shrunk3d.com">Email Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Shrunk 3D Jacksonville. A Shrunk 3D Franchise.</span>
+      <a href="https://www.shrunk3d.com" target="_blank" rel="noopener" style="color:var(--grey);">shrunk3d.com (National) →</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

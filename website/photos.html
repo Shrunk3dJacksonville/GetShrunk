@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Order a custom 3D figurine from photos — people, pets, vehicles, and buildings. Shrunk 3D Jacksonville builds your model by hand from photos you submit. 4–6 week turnaround.">
+  <title>Order via Photos | Shrunk 3D Jacksonville</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="nav-logo-text">Shrunk 3D <span>Jacksonville</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products & Pricing</a></li>
+      <li><a href="events.html">Book an Event</a></li>
+      <li><a href="nil.html">NIL Program</a></li>
+      <li><a href="photos.html" class="active">Order via Photos</a></li>
+    </ul>
+    <a href="#order-form" class="btn btn-primary nav-cta btn-sm">Start Your Order</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products & Pricing</a>
+    <a href="events.html">Book an Event</a>
+    <a href="nil.html">NIL Program</a>
+    <a href="photos.html">Order via Photos</a>
+    <a href="#order-form" class="btn btn-primary">Start Your Order</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" style="border-top:none;">
+  <div class="container">
+    <span class="hero-eyebrow">2D to 3D Conversion</span>
+    <h1>Can't Make It to an Event?<br><span>We Can Still Make You.</span></h1>
+    <p class="hero-subtitle">Submit photos. A skilled designer builds your 3D model by hand. You get a 360° preview before anything prints. Ships in 4–6 weeks.</p>
+    <div class="hero-ctas">
+      <a href="#order-form" class="btn btn-primary btn-lg">Start My Order</a>
+      <a href="#photo-guide" class="btn btn-secondary btn-lg">Photo Requirements</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY COSTS MORE -->
+<section>
+  <div class="container" style="max-width:860px;">
+    <div class="why-box">
+      <h3>💡 Why Does This Cost More Than a Live Scan?</h3>
+      <p>When you step into the 95-camera booth at an event, every camera fires simultaneously and captures a perfect digital snapshot in under one second. The data is clean, precise, and complete.</p>
+      <p>When we work from photos, a human designer manually builds your 3D model by hand — interpreting angles, reconstructing depth, and filling in details the camera couldn't see. It takes approximately two weeks of skilled design work just to create the file before a single gram of material is printed.</p>
+      <p><strong style="color:var(--white);">What you get for that investment:</strong></p>
+      <ul class="why-list">
+        <li>A completely custom 3D model built from your photos</li>
+        <li>A full 360° rendered preview before anything prints</li>
+        <li>Unlimited revisions until you love it</li>
+        <li>The ability to order anything — people, pets, vehicles, buildings, and more</li>
+      </ul>
+      <p style="margin-top:16px;font-style:italic;color:var(--grey);">The live scan booth is fast because the technology does the work. The 2D→3D service is priced the way it is because a skilled artist does the work.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT TYPE CARDS -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">What We Can Make</span>
+      <h2>People, Pets, Vehicles, Buildings</h2>
+      <p>If you can photograph it, we can probably print it.</p>
+    </div>
+
+    <div class="grid-2" style="gap:20px;">
+
+      <!-- PEOPLE -->
+      <div class="product-card">
+        <div class="product-card-img">👤</div>
+        <div class="product-card-body">
+          <h3>People & Full Figurines</h3>
+          <p>Full body figurines built from photos. More angles = more detail. Great for people who can't travel to Jacksonville for a live scan.</p>
+          <div style="margin-bottom:14px;">
+            <div class="product-price" style="margin-bottom:4px;">4" = $225 · 6" = $275 · 8" = $350</div>
+            <div style="font-size:0.82rem;color:var(--grey);">Includes $150 design fee · 4–6 week turnaround</div>
+          </div>
+          <div style="font-size:0.85rem;color:var(--light-grey);">
+            <strong style="color:var(--white);">Also available:</strong> 3D File Only (no print) — $199–$250
+          </div>
+        </div>
+      </div>
+
+      <!-- PETS -->
+      <div class="product-card">
+        <div class="product-card-img">🐾</div>
+        <div class="product-card-body">
+          <h3>Pets & Animals</h3>
+          <p>Beloved companions, service animals, and memorial tributes. Capture your pet's fur patterns, markings, and personality in full 3D.</p>
+          <div style="margin-bottom:14px;">
+            <div class="product-price" style="margin-bottom:4px;">4" = $225 · 5" = $275 · 6" = $350</div>
+            <div style="font-size:0.82rem;color:var(--grey);">Includes $150 design fee · 4–6 week turnaround</div>
+          </div>
+          <div style="font-size:0.85rem;color:var(--light-grey);padding:10px;background:rgba(255,109,0,0.07);border-radius:var(--radius);">
+            Memorial tributes for pets who've passed — we take these with the care they deserve.
+          </div>
+        </div>
+      </div>
+
+      <!-- VEHICLES -->
+      <div class="product-card">
+        <div class="product-card-img">🚗</div>
+        <div class="product-card-body">
+          <h3>Vehicles</h3>
+          <p>Cars, trucks, vans, motorcycles, boats. Interior and engine upgrades available. Perfect for car shows, bike rallies, boat expos, custom builds, and gifts for automotive enthusiasts.</p>
+          <div style="margin-bottom:14px;">
+            <div class="product-price" style="margin-bottom:4px;">4" = $275 · 6" = $399 · 8" = $499</div>
+            <div style="font-size:0.82rem;color:var(--grey);">Includes $150 design fee</div>
+          </div>
+          <div style="font-size:0.85rem;color:var(--light-grey);">
+            <strong style="color:var(--white);">Upgrades available:</strong>
+            <div style="margin-top:6px;display:flex;flex-direction:column;gap:4px;">
+              <span>Basic Interior — +$60</span>
+              <span>Full Detail Interior — +$115</span>
+              <span>Exposed Engine — +$115</span>
+              <span>Motorcycle Engine — +$50</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BUILDINGS -->
+      <div class="product-card">
+        <div class="product-card-img">🏠</div>
+        <div class="product-card-body">
+          <h3>Buildings & Structures</h3>
+          <p>Homes, offices, churches, historical sites. For homeowners, realtors, historical societies, churches, and business owners who want a permanent physical replica of their property.</p>
+          <div style="margin-bottom:14px;">
+            <div class="product-price" style="margin-bottom:4px;">4" = $499</div>
+            <div style="font-size:0.82rem;color:var(--grey);">Includes $225 design fee · 4–6 week turnaround</div>
+          </div>
+          <div style="font-size:0.85rem;color:var(--light-grey);">
+            <strong style="color:var(--white);">Also available:</strong> 3D File Only — $325
+          </div>
+          <div style="margin-top:10px;font-size:0.82rem;padding:8px 12px;background:var(--blue-glow);border-radius:var(--radius);color:var(--blue-light);">
+            Google Maps Street View accepted as supplemental reference.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- NIL CARD -->
+    <div class="callout-box mt-8" style="display:flex;align-items:center;gap:24px;text-align:left;flex-wrap:wrap;">
+      <div style="font-size:3rem;flex-shrink:0;">🏆</div>
+      <div style="flex:1;min-width:260px;">
+        <h3 style="margin-bottom:8px;">NIL Partner? Order Remotely via Photos</h3>
+        <p style="margin-bottom:0;">Can't make it to Jacksonville for the scan? Order your NIL figurine remotely via the photo process. Same quality, same fulfillment, same royalty program.</p>
+      </div>
+      <a href="nil.html" class="btn btn-blue" style="flex-shrink:0;">See NIL Program →</a>
+    </div>
+  </div>
+</section>
+
+<!-- THE PROCESS -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">How It Works</span>
+      <h2>Five Steps from Photos to Doorstep</h2>
+      <p>Turnaround: <strong style="color:var(--white);">4–6 weeks from payment confirmation.</strong></p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h4>📋 Submit the form below with photos + details</h4>
+          <p>Use the three file upload fields to attach your photos. The more photos you provide — and the better the quality — the more accurate your model will be.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h4>📞 Dave reviews and contacts you within 48 hours</h4>
+          <p>Dave personally reviews every order. He'll confirm your details, answer questions, and arrange payment via Clover POS or direct payment. No checkout here — real conversation first.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h4>✏️ Design team builds your 3D model (~2 weeks)</h4>
+          <p>A skilled 3D designer manually constructs your model from your photos. This is painstaking, craft-level work — interpreting angles, reconstructing depth, capturing every detail.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h4>✅ You receive a 360° rendered preview — unlimited revisions</h4>
+          <p>Before a single gram of material is printed, you see your model from every angle. Request any changes. We revise until you approve. This is your guarantee.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">5</div>
+        <div class="step-content">
+          <h4>📦 Approved file goes to print → ships to you</h4>
+          <p>Once you approve the preview, your model goes to full-color production and ships to your door. Standard shipping: $14.95 per order.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO REQUIREMENTS -->
+<section id="photo-guide">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Photo Requirements</span>
+      <h2>Better Photos = Better Figurine</h2>
+      <p>A single photo is accepted, but quality will be reduced. More angles = more accuracy. Here's exactly what to shoot.</p>
+    </div>
+
+    <div class="grid-2" style="gap:20px;">
+
+      <div class="photo-req-card">
+        <h4>🧍 People</h4>
+        <ul class="photo-req-list">
+          <li>Minimum 5 photos — more is better</li>
+          <li>Required: Front, Left Side, Right Side, Back, Top-down</li>
+          <li>Bright, clear lighting — natural light preferred</li>
+          <li>Wear exactly what you want in the final product</li>
+          <li>No heavy filters or editing</li>
+          <li>Include tattoos, unique features, and accessories in dedicated closeup shots</li>
+          <li>Full body visible in at least 3 shots</li>
+        </ul>
+      </div>
+
+      <div class="photo-req-card">
+        <h4>🐾 Pets & Animals</h4>
+        <ul class="photo-req-list">
+          <li>Full body from both sides + front view (minimum)</li>
+          <li>Capture fur patterns and unique markings clearly</li>
+          <li>Multiple angles in good natural light</li>
+          <li>Include face closeup for detail</li>
+          <li>If coat is multicolored, capture all color areas</li>
+          <li>Avoid blurry action shots — seated or standing poses work best</li>
+        </ul>
+      </div>
+
+      <div class="photo-req-card">
+        <h4>🚗 Vehicles</h4>
+        <ul class="photo-req-list">
+          <li>Front, Rear, Both Sides, Top-down (minimum)</li>
+          <li>3/4 angle shots (front-left and rear-right) helpful</li>
+          <li>Interior shots if upgrading to Basic or Full Detail Interior</li>
+          <li>Engine bay shots if ordering engine upgrade</li>
+          <li>Closeups of custom details: rims, plates, body mods, decals</li>
+          <li>Clean vehicle preferred — remove clutter from background</li>
+        </ul>
+      </div>
+
+      <div class="photo-req-card">
+        <h4>🏠 Buildings & Structures</h4>
+        <ul class="photo-req-list">
+          <li>All four sides of the structure</li>
+          <li>Aerial / top-down view (drone, satellite, or elevated vantage)</li>
+          <li>Google Maps Street View accepted as supplemental reference</li>
+          <li>Closeups of unique architectural details: windows, doors, trim, signage</li>
+          <li>Shoot on a clear day — avoid heavy shadows if possible</li>
+          <li>Include any relevant landscaping or surrounding context</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="notice mt-6" style="text-align:center;">
+      <strong>Single photo accepted — but model quality will be reduced.</strong> When in doubt, submit more photos. Dave will tell you if he needs more during the review call.
+    </div>
+  </div>
+</section>
+
+<!-- ORDER FORM -->
+<section id="order-form">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow">Place Your Order</span>
+      <h2>Submit Your Photos & Details</h2>
+      <p>Fill out everything below. Dave reviews within 48 hours, contacts you to confirm, and arranges payment before work begins.</p>
+    </div>
+
+    <div class="form-card" style="max-width:820px;margin:0 auto;">
+      <!-- GHL FORM EMBED POINT
+           Replace this form with your GHL embedded form snippet.
+           Pipeline: "2D-3D Orders" | Tag: 2D3D-Order
+           Workflow: tag contact → add to pipeline → internal email to Dave (with attachments) → auto-reply to customer.
+           Three file upload fields. 25MB limit per field.
+           Attribution field pre-filled: S3DJAX
+      -->
+      <form id="photo-order-form" onsubmit="handleFormSubmit(event, 'photos')">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ph-first-name">First Name *</label>
+            <input type="text" id="ph-first-name" name="firstName" required placeholder="Jane">
+          </div>
+          <div class="form-group">
+            <label for="ph-last-name">Last Name *</label>
+            <input type="text" id="ph-last-name" name="lastName" required placeholder="Smith">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ph-email">Email *</label>
+            <input type="email" id="ph-email" name="email" required placeholder="jane@example.com">
+          </div>
+          <div class="form-group">
+            <label for="ph-phone">Phone</label>
+            <input type="tel" id="ph-phone" name="phone" placeholder="(904) 555-0000">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ph-subject">Subject Type *</label>
+            <select id="ph-subject" name="subjectType" required>
+              <option value="">What are we making?</option>
+              <option>Person</option>
+              <option>Pet / Animal</option>
+              <option>Vehicle (Car, Truck, Bike, Boat)</option>
+              <option>Building / Structure</option>
+              <option>NIL / Entertainer figurine</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ph-size">Product Size *</label>
+            <select id="ph-size" name="size" required>
+              <option value="">Select a size</option>
+              <option>Small — 4"</option>
+              <option>Medium — 6"</option>
+              <option>Large — 8"</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ph-base">Display Base?</label>
+            <select id="ph-base" name="displayBase" onchange="toggleBaseInscription(this.value)">
+              <option value="">Select...</option>
+              <option value="yes">Yes — with custom inscription</option>
+              <option value="no">No base needed</option>
+            </select>
+          </div>
+          <div class="form-group" id="base-inscription-group" style="display:none;">
+            <label for="ph-inscription">Base Inscription Text</label>
+            <input type="text" id="ph-inscription" name="baseInscription" placeholder="e.g. Jane Smith · Class of 2025">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="ph-description">Description — Tell us what to make *</label>
+          <textarea id="ph-description" name="description" required placeholder="For people: outfit details, hair color, any specific features to capture. For vehicles: make, model, year, color, any custom mods. For buildings: address, material finishes, any unique details. For pets: breed, name, coat colors and markings."></textarea>
+        </div>
+        <div class="form-group">
+          <label for="ph-special">Special Instructions</label>
+          <textarea id="ph-special" name="specialInstructions" style="min-height:80px;" placeholder="Anything else? Surprises, gifts, rush requests, specific details you want to make sure we get right..."></textarea>
+        </div>
+
+        <!-- FILE UPLOADS -->
+        <div style="margin-bottom:24px;">
+          <div style="font-size:0.88rem;font-weight:600;color:var(--light-grey);margin-bottom:12px;">
+            📎 Photo Uploads <span style="color:var(--grey);font-weight:400;">(25MB max per field — use all three fields for more photos)</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div class="file-upload-field">
+              <input type="file" id="file1" name="file1" accept="image/*,video/*,.pdf" onchange="showFileName(this, 'file1-label')">
+              <label class="file-upload-label" for="file1">
+                <strong>Photos 1</strong> — Click to upload · Drag &amp; drop supported<br>
+                <span>Front, side, or main reference photos</span>
+              </label>
+              <div class="file-selected" id="file1-label"></div>
+            </div>
+            <div class="file-upload-field">
+              <input type="file" id="file2" name="file2" accept="image/*,video/*,.pdf" onchange="showFileName(this, 'file2-label')">
+              <label class="file-upload-label" for="file2">
+                <strong>Photos 2</strong> — Click to upload · Additional angles
+              </label>
+              <div class="file-selected" id="file2-label"></div>
+            </div>
+            <div class="file-upload-field">
+              <input type="file" id="file3" name="file3" accept="image/*,video/*,.pdf" onchange="showFileName(this, 'file3-label')">
+              <label class="file-upload-label" for="file3">
+                <strong>Photos 3</strong> — Click to upload · Closeups, details, reference shots
+              </label>
+              <div class="file-selected" id="file3-label"></div>
+            </div>
+          </div>
+          <p class="form-note mt-4">Can't upload all your photos here? Dave will request additional files via email after review. Don't let photo uploads block you from submitting.</p>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="ph-referral">How did you hear about us?</label>
+            <select id="ph-referral" name="referral">
+              <option value="">Select...</option>
+              <option>Instagram</option>
+              <option>Facebook</option>
+              <option>TikTok</option>
+              <option>A friend or referral</option>
+              <option>Saw the booth at an event</option>
+              <option>Google search</option>
+              <option>QR code / flyer</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group" style="display:none;">
+            <!-- Attribution pre-filled: S3DJAX -->
+            <input type="hidden" name="attribution" value="S3DJAX">
+          </div>
+        </div>
+
+        <div class="form-submit">
+          <button type="submit" class="btn btn-primary btn-lg full-width">Submit My Order →</button>
+        </div>
+        <p class="form-note text-center mt-4">
+          No payment collected here. Dave contacts you within 48 hours to confirm details and arrange payment. Turnaround is 4–6 weeks from payment confirmation.
+        </p>
+      </form>
+
+      <div id="photos-success" style="display:none;text-align:center;padding:40px 20px;">
+        <div style="font-size:3rem;margin-bottom:16px;">✅</div>
+        <h3 style="margin-bottom:12px;">Order Submitted!</h3>
+        <p>We've got your order! Dave will review your photos and reach out within 48 hours to confirm details and arrange payment. Total turnaround is 4–6 weeks from your approval of the design.</p>
+        <p style="margin-top:12px;"><a href="products.html">See full pricing →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo-text" style="font-size:1.2rem;">Shrunk 3D <span>Jacksonville</span></span>
+        <p>Your Memories Captured in 3D. Jacksonville & Northeast Florida.</p>
+        <div class="footer-contact-info" style="margin-top:16px;">
+          <div class="footer-contact-item">📞 <a href="tel:9048150701">904-815-0701</a></div>
+          <div class="footer-contact-item">✉️ <a href="mailto:jax@shrunk3d.com">jax@shrunk3d.com</a></div>
+          <div class="footer-contact-item">🌐 <a href="https://www.shrunk3d.com/jacksonville" target="_blank" rel="noopener">shrunk3d.com/jacksonville</a></div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="products.html">Products & Pricing</a></li>
+          <li><a href="events.html">Book an Event</a></li>
+          <li><a href="nil.html">NIL Program</a></li>
+          <li><a href="photos.html">Order via Photos</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://instagram.com/Shrunk3D_Jacksonville" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="mailto:jax@shrunk3d.com">Email Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Shrunk 3D Jacksonville. A Shrunk 3D Franchise.</span>
+      <a href="https://www.shrunk3d.com" target="_blank" rel="noopener" style="color:var(--grey);">shrunk3d.com (National) →</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
