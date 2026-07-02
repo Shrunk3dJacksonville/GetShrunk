@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shrunk 3D Jacksonville — Retractable Banner 24"×96"</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #e8e8e8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .print-note {
+    color: #888;
+    font-size: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .print-note strong { color: #159e9e; }
+
+  .banner {
+    width: 300px;
+    height: 1200px;
+    background: linear-gradient(180deg, #ffffff 0%, #f4fafa 40%, #eaf7f7 70%, #ffffff 100%);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Top teal accent bar */
+  .top-strip {
+    width: 100%;
+    height: 10px;
+    background: #1ABFBF;
+    flex-shrink: 0;
+  }
+
+  /* Subtle teal circle bg accent */
+  .bg-circle {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 1px solid rgba(26,191,191,0.12);
+    top: 240px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .bg-circle-2 {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: rgba(26,191,191,0.05);
+    top: 280px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    padding: 0 18px;
+  }
+
+  /* ── LOGO ── */
+  .logo-section {
+    padding: 20px 0 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .brand-name {
+    font-size: 30px;
+    font-weight: 900;
+    color: #1ABFBF;
+    letter-spacing: 2px;
+    line-height: 1;
+  }
+
+  .brand-sub {
+    font-size: 9px;
+    color: #777;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  .divider {
+    width: 70%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #1ABFBF, transparent);
+    margin: 10px 0;
+  }
+
+  /* ── EVENT TAG ── */
+  .event-tag {
+    font-size: 8.5px;
+    font-weight: 700;
+    color: #1ABFBF;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: rgba(26,191,191,0.1);
+    border: 1.5px solid #1ABFBF;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+  }
+
+  /* ── HERO ── */
+  .hero-headline {
+    font-size: 42px;
+    font-weight: 900;
+    color: #222;
+    line-height: 0.95;
+    text-align: center;
+    letter-spacing: -1px;
+    margin-bottom: 4px;
+  }
+
+  .hero-sub {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1ABFBF;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  /* ── 360 GRAPHIC ── */
+  .camera-graphic {
+    margin: 6px 0;
+  }
+
+  /* ── WHAT SECTION ── */
+  .what-section {
+    background: #fff;
+    border-left: 3px solid #1ABFBF;
+    padding: 10px 14px;
+    width: 90%;
+    margin: 10px 0;
+    border-radius: 0 6px 6px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+
+  .what-headline {
+    font-size: 11px;
+    font-weight: 800;
+    color: #1ABFBF;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .what-body {
+    font-size: 8.5px;
+    color: #555;
+    line-height: 1.55;
+    font-weight: 500;
+  }
+
+  .what-body strong { color: #1ABFBF; font-weight: 700; }
+
+  /* ── STEPS ── */
+  .steps-section {
+    width: 90%;
+    margin: 8px 0;
+  }
+
+  .steps-title {
+    font-size: 13px;
+    font-weight: 800;
+    color: #222;
+    letter-spacing: 1px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 7px;
+  }
+
+  .step-num {
+    min-width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #1ABFBF;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .step-title {
+    font-size: 11px;
+    font-weight: 800;
+    color: #222;
+    letter-spacing: 0.5px;
+  }
+
+  .step-desc {
+    font-size: 7.5px;
+    color: #777;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  /* ── PRICING ── */
+  .offer-section {
+    width: 90%;
+    margin: 8px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .offer-free {
+    background: #1ABFBF;
+    padding: 10px 14px;
+    text-align: center;
+    border-radius: 8px;
+  }
+
+  .offer-free .label {
+    font-size: 9px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.85);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  .offer-free .price {
+    font-size: 36px;
+    font-weight: 900;
+    color: #fff;
+    line-height: 1;
+  }
+
+  .offer-free .desc {
+    font-size: 7px;
+    color: rgba(255,255,255,0.8);
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+
+  .offer-upsell {
+    border: 1.5px solid #ddd;
+    background: #fff;
+    padding: 8px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+  }
+
+  .upsell-label {
+    font-size: 7.5px;
+    color: #777;
+    line-height: 1.5;
+    font-weight: 600;
+  }
+
+  .upsell-label strong {
+    color: #222;
+    font-size: 9px;
+    display: block;
+    font-weight: 800;
+  }
+
+  .upsell-price {
+    font-size: 22px;
+    font-weight: 900;
+    color: #222;
+    text-align: right;
+    line-height: 1;
+  }
+
+  .upsell-price span {
+    font-size: 8px;
+    color: #999;
+    display: block;
+    font-weight: 600;
+  }
+
+  /* ── 95 CAMERAS BADGE ── */
+  .tech-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0;
+    width: 90%;
+    background: #fff;
+    border: 1.5px solid rgba(26,191,191,0.25);
+    padding: 8px 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+
+  .tech-num {
+    font-size: 30px;
+    font-weight: 900;
+    color: #1ABFBF;
+    line-height: 1;
+  }
+
+  .tech-title {
+    font-size: 10px;
+    font-weight: 800;
+    color: #222;
+    letter-spacing: 0.5px;
+  }
+
+  .tech-desc {
+    font-size: 7px;
+    color: #888;
+    line-height: 1.3;
+    font-weight: 500;
+  }
+
+  /* ── TAGLINE ── */
+  .tagline-section {
+    text-align: center;
+    margin: 10px 0 6px;
+  }
+
+  .tagline {
+    font-size: 14px;
+    font-weight: 700;
+    color: #555;
+    letter-spacing: 1px;
+    line-height: 1.3;
+    font-style: italic;
+  }
+
+  /* ── COLLAB ── */
+  .collab-badge {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 6px 0;
+    padding: 5px 12px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    width: 100%;
+  }
+
+  .collab-text {
+    font-size: 7px;
+    color: #999;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+
+  /* ── FOOTER ── */
+  .footer-section {
+    width: 100%;
+    margin-top: auto;
+    padding: 12px 18px 0;
+  }
+
+  .footer-divider {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #1ABFBF, transparent);
+    margin-bottom: 10px;
+  }
+
+  .footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 10px;
+  }
+
+  .qr-placeholder {
+    width: 55px;
+    height: 55px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    border: 1.5px solid #eee;
+    flex-shrink: 0;
+  }
+
+  .qr-placeholder svg { width: 46px; height: 46px; }
+
+  .contact-info { flex: 1; text-align: right; }
+
+  .insta {
+    font-size: 10px;
+    font-weight: 800;
+    color: #1ABFBF;
+    letter-spacing: 0.5px;
+  }
+
+  .website {
+    font-size: 7px;
+    color: #999;
+    font-weight: 600;
+    margin-top: 2px;
+  }
+
+  .phone {
+    font-size: 8px;
+    color: #555;
+    font-weight: 700;
+    margin-top: 2px;
+  }
+
+  .bottom-strip {
+    width: 100%;
+    height: 10px;
+    background: #1ABFBF;
+    flex-shrink: 0;
+  }
+
+  @media print {
+    body { background: white; padding: 0; }
+    .print-note { display: none; }
+    .banner { width: 24in; height: 96in; box-shadow: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="print-note">
+  Print dimensions: <strong>24" × 96"</strong> — Open in Chrome → Print → Custom paper 24×96"
+</div>
+
+<div class="banner">
+  <div class="top-strip"></div>
+  <div class="bg-circle"></div>
+  <div class="bg-circle-2"></div>
+
+  <div class="content">
+
+    <!-- LOGO -->
+    <div class="logo-section">
+      <svg width="80" height="80" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="60" cy="60" rx="54" ry="22" stroke="#1ABFBF" stroke-width="2.5" fill="none"/>
+        <ellipse cx="60" cy="60" rx="54" ry="22" stroke="#1ABFBF" stroke-width="2.5" fill="none" transform="rotate(60 60 60)"/>
+        <ellipse cx="60" cy="60" rx="54" ry="22" stroke="#1ABFBF" stroke-width="2.5" fill="none" transform="rotate(120 60 60)"/>
+        <circle cx="60" cy="60" r="10" fill="#1ABFBF"/>
+        <circle cx="60" cy="60" r="6" fill="#fff"/>
+        <text x="60" y="58" font-family="Poppins, sans-serif" font-size="11" fill="#E8474C" text-anchor="middle" font-weight="900" letter-spacing="0.5">SHRUNK</text>
+        <text x="60" y="68" font-family="Poppins, sans-serif" font-size="5" fill="#888" text-anchor="middle" font-weight="600" letter-spacing="0.5">JACKSONVILLE</text>
+        <text x="98" y="82" font-family="Poppins, sans-serif" font-size="10" fill="#1ABFBF" text-anchor="middle" font-weight="900">3D</text>
+      </svg>
+      <div class="brand-name">SHRUNK 3D</div>
+      <div class="brand-sub">Jacksonville, FL</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="event-tag">Spring Fling 2026</div>
+
+    <!-- HERO -->
+    <div class="hero-headline">Step In.<br>Strike a Pose.</div>
+    <div class="hero-sub">Go Viral in 3D.</div>
+
+    <!-- 360 GRAPHIC -->
+    <div class="camera-graphic">
+      <svg width="200" height="90" viewBox="0 0 200 90" fill="none">
+        <ellipse cx="100" cy="72" rx="55" ry="9" fill="rgba(26,191,191,0.1)" stroke="#1ABFBF" stroke-width="1"/>
+        <circle cx="100" cy="36" r="10" fill="#1ABFBF" opacity="0.7"/>
+        <path d="M100 46 C87 46 80 55 80 63 L120 63 C120 55 113 46 100 46Z" fill="#1ABFBF" opacity="0.7"/>
+        <path d="M58 63 Q38 36 58 10" stroke="#1ABFBF" stroke-width="1.5" fill="none" stroke-dasharray="4,3" opacity="0.4"/>
+        <path d="M142 63 Q162 36 142 10" stroke="#1ABFBF" stroke-width="1.5" fill="none" stroke-dasharray="4,3" opacity="0.4"/>
+        <path d="M55 42 Q100 18 145 42" stroke="#1ABFBF" stroke-width="1.5" fill="none" stroke-dasharray="4,3" opacity="0.4"/>
+        <rect x="20" y="28" width="14" height="10" rx="2" fill="#eee" stroke="#1ABFBF" stroke-width="0.75"/>
+        <circle cx="27" cy="33" r="3" fill="#1ABFBF" opacity="0.5"/>
+        <rect x="166" y="28" width="14" height="10" rx="2" fill="#eee" stroke="#1ABFBF" stroke-width="0.75"/>
+        <circle cx="173" cy="33" r="3" fill="#1ABFBF" opacity="0.5"/>
+        <rect x="53" y="8" width="14" height="10" rx="2" fill="#eee" stroke="#1ABFBF" stroke-width="0.75"/>
+        <circle cx="60" cy="13" r="3" fill="#1ABFBF" opacity="0.5"/>
+        <rect x="133" y="8" width="14" height="10" rx="2" fill="#eee" stroke="#1ABFBF" stroke-width="0.75"/>
+        <circle cx="140" cy="13" r="3" fill="#1ABFBF" opacity="0.5"/>
+        <text x="100" y="86" font-family="Poppins, sans-serif" font-size="10" fill="#1ABFBF" text-anchor="middle" font-weight="800" letter-spacing="2">360° EXPERIENCE</text>
+      </svg>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- WHAT IS IT -->
+    <div class="what-section">
+      <div class="what-headline">What is Shrunk 3D?</div>
+      <div class="what-body">
+        A mobile booth with <strong>95 cameras</strong> captures your entire body in <strong>2–3 seconds</strong>.
+        You'll get a cinematic 360° video delivered <strong>within 24 hours</strong> — plus the option to
+        turn it into a full-color <strong>3D printed figurine of you</strong>.
+      </div>
+    </div>
+
+    <!-- STEPS -->
+    <div class="steps-section">
+      <div class="steps-title">How It Works</div>
+
+      <div class="step">
+        <div class="step-num">1</div>
+        <div style="flex:1;">
+          <div class="step-title">Step In</div>
+          <div class="step-desc">Walk onto the platform and strike your best pose</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <div style="flex:1;">
+          <div class="step-title">Scan</div>
+          <div class="step-desc">95 cameras capture you from every angle in 2–3 seconds</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <div style="flex:1;">
+          <div class="step-title">Get Your Video</div>
+          <div class="step-desc">Your 6-second 360° video is sent within 24 hours</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- PRICING -->
+    <div class="offer-section">
+      <div class="offer-free">
+        <div class="label">360° Video Experience</div>
+        <div class="price">FREE</div>
+        <div class="desc">All Spring Fling guests welcome</div>
+      </div>
+
+      <div class="offer-upsell">
+        <div class="upsell-label">
+          <strong>3D Printed Figurine</strong>
+          Full-color · Ships in ~4 weeks
+        </div>
+        <div class="upsell-price">
+          $110
+          <span>starting at</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 95 CAMERAS -->
+    <div class="tech-badge">
+      <div class="tech-num">95</div>
+      <div style="flex:1;">
+        <div class="tech-title">Cameras. One Scan.</div>
+        <div class="tech-desc">Full-color 3D capture · 1200 DPI print · HP Jet Fusion</div>
+      </div>
+    </div>
+
+    <!-- TAGLINE -->
+    <div class="tagline-section">
+      <div class="tagline">"Your Memories<br>Captured in 3D"</div>
+    </div>
+
+    <!-- COLLAB -->
+    <div class="collab-badge">
+      <div class="collab-text">Official Activation Partner · Spring Fling 2026</div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer-section">
+      <div class="footer-divider"></div>
+      <div class="footer-content">
+        <div class="qr-placeholder">
+          <svg viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+            <rect width="50" height="50" fill="white"/>
+            <rect x="2" y="2" width="14" height="14" fill="#222"/>
+            <rect x="4" y="4" width="10" height="10" fill="white"/>
+            <rect x="6" y="6" width="6" height="6" fill="#222"/>
+            <rect x="34" y="2" width="14" height="14" fill="#222"/>
+            <rect x="36" y="4" width="10" height="10" fill="white"/>
+            <rect x="38" y="6" width="6" height="6" fill="#222"/>
+            <rect x="2" y="34" width="14" height="14" fill="#222"/>
+            <rect x="4" y="36" width="10" height="10" fill="white"/>
+            <rect x="6" y="38" width="6" height="6" fill="#222"/>
+            <rect x="20" y="6" width="4" height="4" fill="#222"/>
+            <rect x="26" y="6" width="6" height="4" fill="#222"/>
+            <rect x="20" y="14" width="6" height="4" fill="#222"/>
+            <rect x="20" y="20" width="10" height="4" fill="#222"/>
+            <rect x="32" y="20" width="6" height="6" fill="#222"/>
+            <rect x="40" y="20" width="6" height="4" fill="#222"/>
+            <text x="25" y="49" font-size="3.5" text-anchor="middle" fill="#222" font-family="Poppins, sans-serif" font-weight="600">SCAN ME</text>
+          </svg>
+        </div>
+        <div class="contact-info">
+          <div class="insta">@Shrunk3D_Jacksonville</div>
+          <div class="website">shrunk3djax.com</div>
+          <div class="phone">(904) 815-0701</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="bottom-strip"></div>
+</div>
+
+<div class="print-note" style="margin-top:20px; color:#999;">
+  Replace QR placeholder with real QR pointing to shrunk3djax.com
+</div>
+
+</body>
+</html>
